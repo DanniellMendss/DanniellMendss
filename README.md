@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
   <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
 </picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
-</div>currently_building
+</div>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,45:102A43,100:00C2D7&text=DANIEL%20MENDES&fontColor=F4FBFF&fontSize=58&fontAlignY=42&desc=SOFTWARE%20%2F%20SYSTEMS%20%2F%20IDEAS&descSize=15&descAlignY=62&animation=fadeIn" alt="Banner Daniel Mendes" />

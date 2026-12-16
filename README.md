@@ -1,10 +1,3 @@
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
-</picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
-</div>
-
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,45:102A43,100:00C2D7&text=DANIEL%20MENDES&fontColor=F4FBFF&fontSize=58&fontAlignY=42&desc=SOFTWARE%20%2F%20SYSTEMS%20%2F%20IDEAS&descSize=15&descAlignY=62&animation=fadeIn" alt="Banner Daniel Mendes" />
   
@@ -27,7 +20,13 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1000&color=61E7F2&center=true&vCenter=true&width=720&lines=Eu+gosto+de+construir+coisas+que+funcionam.;Do+primeiro+rascunho+ao+deploy.;C%C3%B3digo+%C3%A9+ferramenta.+Resolver+%C3%A9+o+objetivo." alt="Frases sobre desenvolvimento" />
 </div>
-
+<br/>
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+</picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
+</div>
 <br/>
 
 ## 👤 Sobre mim

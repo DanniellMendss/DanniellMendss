@@ -13,22 +13,11 @@ Transformo ideias em soluções digitais bem construídas e cuido do ciclo intei
 
 ## Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>DmCode Solutions</h3>
-      Experiências digitais e soluções sob medida para negócios.<br/><br/>
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code><br/><br/>
-      <a href="https://www.dmcodesolutions.com.br/">Visitar site</a> | <a href="https://github.com/DanniellMendss/dmcodesolutions-site">Ver código</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Sistema de Agendamentos</h3>
-      Gestão de clientes, serviços e agenda em uma interface fluida.<br/><br/>
-      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code><br/><br/>
-      <a href="https://github.com/DanniellMendss/sistema-agendamento">Ver código</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.dmcodesolutions.com.br/"><img width="49%" src="./dmcode.svg" alt="DmCode Solutions: experiências digitais sob medida. Next.js, TypeScript e Tailwind." /></a>
+  <a href="https://github.com/DanniellMendss/sistema-agendamento"><img width="49%" src="./agenda.svg" alt="Sistema de Agendamentos: clientes, serviços e agenda. React, Node.js, Express e MongoDB." /></a>
+</p>
+<p align="center">Código: <a href="https://github.com/DanniellMendss/dmcodesolutions-site">site da DmCode</a> e <a href="https://github.com/DanniellMendss/sistema-agendamento">sistema de agendamentos</a></p>
 
 ## O que eu construo
 
@@ -44,8 +33,6 @@ Transformo ideias em soluções digitais bem construídas e cuido do ciclo intei
 </p>
 
 ## Atividade
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanniellMendss&bg_color=08111F&color=61E7F2&line=61E7F2&point=FFB454&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />

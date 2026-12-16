@@ -1,4 +1,4 @@
-<img src="./hero.svg" width="100%" alt="Daniel Mendes. Do rascunho ao deploy." />
+<img src="./hero (1).svg" width="100%" alt="Daniel Mendes. Do rascunho ao deploy." />
 
 <p align="center">
   <a href="https://www.dmcodesolutions.com.br/"><b>DmCode Solutions</b></a> &nbsp;

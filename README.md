@@ -3,6 +3,13 @@
 <a href="https://linkedin.com/in/danielmendes"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:contato@dmcodesolutions.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+</picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
+</div>currently_building
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=5CE1FF&center=true&vCenter=true&width=760&lines=Transformando+problemas+reais+em+solu%C3%A7%C3%B5es.;Do+frontend+%C3%A0+infraestrutura.;Construindo.+Automatizando.+Evoluindo." alt="Apresentação animada" />
 <img src="https://komarev.com/ghpvc/?username=DanniellMendss&label=VISITAS&color=0891b2&style=flat-square" alt="Visualizações do perfil" />
 <img src="https://img.shields.io/github/followers/DanniellMendss?label=SEGUIDORES&style=flat-square&color=123B5D" alt="Seguidores" /></div>whoami

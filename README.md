@@ -153,7 +153,7 @@ Gosto de pegar uma ideia, entender o problema por trás dela e transformar isso 
   
   <p>Um mini game sci-fi feito para sair do padrão de um perfil de desenvolvedor.</p>
   
-  <a href="https://DanniellMendss.github.io/dm-runner/">
+  <a href="https://game-alpha-inky-14.vercel.app/">
     <img src="https://img.shields.io/badge/ABRIR%20O%20JOGO-00C9D8?style=for-the-badge&logo=github&logoColor=06101B" alt="Abrir DM Runner" />
   </a>
   

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050914">
+<meta name="description" content="DM Runner: Digital Escape. Um endless runner sci-fi criado por Daniel Mendes.">
+<title>DM RUNNER // DIGITAL ESCAPE</title>
+<style>
+:root{color-scheme:dark;--cyan:#5cecff;--blue:#7897ff;--violet:#bd8cff;--pink:#ff6fae;--ink:#050914;--muted:#91a8c6}
+*{box-sizing:border-box}
+html{background:var(--ink);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;padding:clamp(12px,3vw,30px);display:grid;place-items:center;color:#eaf8ff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#1a3764 0,#0a1428 42%,#03060d 100%)}
+button{font:inherit}
+.shell{width:min(1120px,100%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.brand{font-weight:950;letter-spacing:.2em;font-size:clamp(15px,3vw,22px)}.brand span{color:var(--cyan);text-shadow:0 0 20px #5cecff88}
+.pill{font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.15em;color:#a9c1df;border:1px solid #2b4568;background:#09162a;border-radius:99px;padding:9px 12px}
+.pill i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#5dffc5;box-shadow:0 0 12px #5dffc5;margin-right:7px}
+.panel{border:1px solid #294565;border-radius:20px;overflow:hidden;background:#071225eF;box-shadow:0 28px 90px #000a,0 0 60px #45cfff12}
+.hud{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:14px 16px;background:linear-gradient(90deg,#081326,#0d1d36);border-bottom:1px solid #223a59}
+.metric{text-align:center;min-width:0}.metric label{display:block;color:#7894b7;font:700 9px/1.4 ui-monospace,monospace;letter-spacing:.18em;margin-bottom:5px}
+.metric strong{font:800 clamp(16px,3.5vw,25px)/1 ui-monospace,monospace;letter-spacing:.04em;font-variant-numeric:tabular-nums}.metric .cyan{color:var(--cyan)}
+.stage{position:relative;background:#050b17}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/7;touch-action:pan-y}
+.overlay{position:absolute;inset:0;display:grid;place-items:center;padding:18px;background:#030816b8;backdrop-filter:blur(7px);text-align:center}
+.overlay.hidden{display:none}
+.dialog{width:min(490px,100%);padding:clamp(18px,4vw,30px);border:1px solid #42618b;border-radius:18px;background:linear-gradient(145deg,#0e203bf5,#080f1ff5);box-shadow:0 0 55px #5cecff20}
+.kicker{color:var(--cyan);font:800 10px/1.5 ui-monospace,monospace;letter-spacing:.22em}
+h1{font-size:clamp(30px,6vw,54px);line-height:1;margin:12px 0;letter-spacing:.05em}h1 span{color:var(--cyan);text-shadow:0 0 24px #5cecff88}
+.dialog p{color:#adc1da;line-height:1.55;font-size:14px;margin:0 0 18px}
+.primary,.control{border:1px solid #83efff;border-radius:10px;background:linear-gradient(110deg,#54dff4,#8b9fff);color:#06101c;font-weight:950;letter-spacing:.1em;padding:13px 19px;cursor:pointer;box-shadow:0 0 25px #5cecff38;transition:transform .15s,filter .15s}
+.primary:hover,.control:hover{transform:translateY(-2px);filter:brightness(1.1)}button:focus-visible{outline:3px solid white;outline-offset:3px}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid #203550}
+.hint{color:#8da5c4;font:11px/1.5 ui-monospace,monospace}.hint b{color:#e6faff}
+.control{padding:9px 14px;font-size:10px}.mobile{display:none;gap:9px;width:100%}.mobile .control{flex:1;padding:14px 8px}
+.footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#607b9d;font:9px/1.5 ui-monospace,monospace;letter-spacing:.15em;padding:13px 4px}
+.footer a{color:var(--cyan);text-decoration:none}
+@media(max-width:650px){body{padding:10px}.top{margin-bottom:9px}.pill{font-size:8px;padding:8px}.hud{padding:11px 6px;gap:2px}.metric label{font-size:8px}.stage canvas{aspect-ratio:4/3}.controls{padding:12px}.hint{width:100%;text-align:center}.mobile{display:flex}.desktop{display:none}.footer{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top"><div class="brand">DM <span>// RUNNER</span></div><div class="pill"><i></i>SYSTEM ONLINE</div></header>
+<section class="panel" aria-label="Jogo DM Runner">
+<div class="hud">
+ <div class="metric"><label>SCORE</label><strong id="score">000000</strong></div>
+ <div class="metric"><label>BEST RUN</label><strong id="best">000000</strong></div>
+ <div class="metric"><label>SECTOR</label><strong class="cyan" id="sector">01</strong></div>
+ <div class="metric"><label>ENERGY</label><strong class="cyan" id="energy">00</strong></div>
+</div>
+<div class="stage">
+<canvas id="game" width="960" height="420" aria-label="Jogo de corrida. Pule e deslize para evitar obstáculos, colete energia."></canvas>
+<div class="overlay" id="overlay">
+ <div class="dialog">
+  <div class="kicker">DIGITAL ESCAPE PROTOCOL // 002</div>
+  <h1>DM <span>RUNNER</span></h1>
+  <p id="intro">A cidade orbital entrou em colapso. Corra, desvie dos bloqueios, colete núcleos de energia e sobreviva até o próximo setor.</p>
+  <button class="primary" id="start">INICIAR MISSÃO</button>
+  <p style="font-size:11px;margin:14px 0 0">PULAR: ESPAÇO / ↑ / W · DESLIZAR: ↓ / S</p>
+ </div>
+</div>
+</div>
+<div class="controls">
+ <div class="hint desktop"><b>ESPAÇO / ↑ / W</b> PULAR &nbsp;·&nbsp; <b>↓ / S</b> DESLIZAR &nbsp;·&nbsp; <b>P / ESC</b> PAUSAR &nbsp;·&nbsp; <b>R</b> REINICIAR</div>
+ <div class="mobile"><button class="control" id="jump">PULAR ↑</button><button class="control" id="slide">DESLIZAR ↓</button><button class="control" id="pause">Ⅱ</button></div>
+ <button class="control desktop" id="pauseDesk">PAUSAR Ⅱ</button>
+</div>
+</section>
+<footer class="footer"><span>DM // DIGITAL WORLD</span><span>THINK · BUILD · INNOVATE</span><span><a href="https://github.com/DanniellMendss" target="_blank" rel="noopener">GITHUB ↗</a></span></footer>
+</main>
+<script>
+(() => {
+'use strict';
+const canvas=document.querySelector('#game'),ctx=canvas.getContext('2d');
+const $=id=>document.getElementById(id),W=960,H=420,ground=340;
+const ui={score:$('score'),best:$('best'),sector:$('sector'),energy:$('energy'),overlay:$('overlay'),start:$('start')};
+const storeKey='dmRunnerBestV2';
+let state='ready',score=0,best=0,energy=0,speed=6,frame=0,spawn=55,shake=0;
+try{best=Number(localStorage.getItem(storeKey)||0)||0}catch{}
+const player={x:138,y:ground-58,w:38,h:58,vy:0,grounded:true,slide:0,run:0,invuln:0};
+let obstacles=[],orbs=[],particles=[],stars=[];
+const rand=(a,b)=>a+Math.random()*(b-a),fmt=n=>String(Math.floor(n)).padStart(6,'0');
+for(let i=0;i<100;i++)stars.push({x:rand(0,W),y:rand(0,260),z:rand(.3,1),s:rand(.5,2)});
+ui.best.textContent=fmt(best);
+function reset(){score=0;energy=0;speed=6;frame=0;spawn=45;shake=0;obstacles=[];orbs=[];particles=[];Object.assign(player,{y:ground-player.h,w:38,h:58,vy:0,grounded:true,slide:0,run:0,invuln:0});updateHud()}
+function updateHud(){ui.score.textContent=fmt(score);ui.best.textContent=fmt(best);ui.sector.textContent=String(1+Math.floor(score/650)).padStart(2,'0');ui.energy.textContent=String(energy).padStart(2,'0')}
+function overlay(title,desc,button,action){ui.overlay.classList.remove('hidden');ui.overlay.querySelector('h1').innerHTML=title;ui.overlay.querySelector('#intro').textContent=desc;ui.start.textContent=button;ui.start.onclick=action}
+function start(){reset();state='playing';ui.overlay.classList.add('hidden')}
+function burst(x,y,color,n=10){for(let i=0;i<n;i++)particles.push({x,y,vx:rand(-3,3),vy:rand(-4,1),life:rand(16,30),max:30,color,size:rand(2,4)})}
+function jump(){if(state==='ready'||state==='over'){start();return}if(state!=='playing')return;if(player.grounded){player.vy=-15.7;player.grounded=false;player.slide=0;burst(player.x+18,ground-4,'#5cecff',8)}}
+function slide(){if(state!=='playing'||!player.grounded)return;player.slide=34}
+function pause(){if(state==='playing'){state='paused';overlay('SIMULAÇÃO <span>PAUSADA</span>','A missão está em espera. Retome quando estiver pronto.','RETOMAR',()=>{state='playing';ui.overlay.classList.add('hidden')})}else if(state==='paused'){state='playing';ui.overlay.classList.add('hidden')}}
+function finish(){if(state!=='playing')return;state='over';shake=12;burst(player.x+20,player.y+25,'#ff6fae',28);if(score>best){best=score;try{localStorage.setItem(storeKey,String(best))}catch{}}updateHud();overlay('MISSÃO <span>ENCERRADA</span>',`Pontuação ${fmt(score)} · Núcleos ${energy} · Recorde ${fmt(best)}. Tente novamente e supere seu limite.`,'JOGAR NOVAMENTE',start)}
+function rectHit(a,b){return a.x+7<b.x+b.w-5&&a.x+a.w-7>b.x+5&&a.y+6<b.y+b.h-4&&a.y+a.h-4>b.y+4}
+function addObstacle(){const kind=Math.random()<.3?'beam':'block';if(kind==='beam'){obstacles.push({kind,x:W+30,y:ground-72,w:rand(66,92),h:22})}else{const h=rand(36,70),w=rand(25,42);obstacles.push({kind,x:W+30,y:ground-h,w,h})}}
+function addOrb(){const y=[ground-75,ground-120,ground-165][Math.floor(rand(0,3))];orbs.push({x:W+25,y,r:10,phase:rand(0,6.2)})}
+function update(){
+ if(state!=='playing')return;frame++;score+=.13*speed;speed=Math.min(14,6+score/520);player.vy+=.72;player.y+=player.vy;
+ if(player.y>=ground-player.h){player.y=ground-player.h;player.vy=0;player.grounded=true}
+ if(player.slide>0)player.slide--;if(player.invuln>0)player.invuln--;player.run+=.22;
+ spawn--;if(spawn<=0){addObstacle();if(Math.random()<.65)addOrb();spawn=Math.max(43,rand(85,120)-(speed-6)*3)}
+ obstacles.forEach(o=>o.x-=speed);obstacles=obstacles.filter(o=>o.x+o.w>-30);
+ orbs.forEach(o=>{o.x-=speed;o.phase+=.08});orbs=orbs.filter(o=>o.x>-30);
+ const hitbox={x:player.x,y:player.y+(player.slide?27:0),w:player.w,h:player.slide?31:player.h-3};
+ for(const o of obstacles){if(rectHit(hitbox,o)){finish();break}}
+ for(let i=orbs.length-1;i>=0;i--){const o=orbs[i];const px=player.x+19,py=player.y+(player.slide?25:25);if(Math.hypot(px-o.x,py-o.y)<27){energy++;score+=75;burst(o.x,o.y,'#ffe58a',12);orbs.splice(i,1)}}
+ particles.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.1;p.life--});particles=particles.filter(p=>p.life>0);
+ updateHud();
+}
+function background(){
+ const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#07152c');g.addColorStop(.65,'#0b1b35');g.addColorStop(1,'#101c35');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ ctx.save();ctx.globalAlpha=.55;ctx.fillStyle='#334e86';ctx.beginPath();ctx.arc(760,105,58,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#82b6ef';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(760,105,91,20,-.2,0,Math.PI*2);ctx.stroke();ctx.restore();
+ stars.forEach(s=>{s.x-=s.z*(state==='playing'?speed*.2:.5);if(s.x<0)s.x=W;ctx.fillStyle=`rgba(185,225,255,${.25+s.z*.65})`;ctx.fillRect(s.x,s.y,s.s,s.s)});
+ const offset=(frame*(state==='playing'?speed*.24:0))%72;
+ for(let i=0;i<17;i++){const x=i*72-offset,h=55+(i*41%105);ctx.fillStyle='#0a1a32';ctx.fillRect(x,ground-h,51,h);ctx.fillStyle='#254a70';for(let y=ground-h+12;y<ground-8;y+=17)ctx.fillRect(x+10,y,5,6)}
+ ctx.fillStyle='#142b49';ctx.fillRect(0,ground,W,H-ground);ctx.strokeStyle='#2c7da0';ctx.globalAlpha=.5;ctx.beginPath();ctx.moveTo(0,ground);ctx.lineTo(W,ground);for(let x=-W;x<W*2;x+=80){ctx.moveTo(W/2,ground);ctx.lineTo(x,H)}for(let y=ground+20;y<H;y+=17){ctx.moveTo(0,y);ctx.lineTo(W,y)}ctx.stroke();ctx.globalAlpha=1;ctx.fillStyle='#5cecff';ctx.fillRect(0,ground,W,2);
+}
+function drawPlayer(){
+ const sliding=player.slide>0,x=player.x,y=player.y+(player.grounded?Math.sin(player.run)*2:0);
+ ctx.save();if(player.invuln%8>4)ctx.globalAlpha=.45;ctx.shadowBlur=22;ctx.shadowColor='#5cecff';ctx.fillStyle='#a7f6ff';
+ if(sliding){ctx.fillRect(x+2,y+29,35,18);ctx.fillStyle='#172e50';ctx.fillRect(x+22,y+32,13,7);ctx.fillStyle='#5cecff';ctx.fillRect(x+5,y+46,12,4);ctx.fillRect(x+28,y+46,12,4)}
+ else{ctx.fillRect(x+11,y+2,20,19);ctx.fillStyle='#152b4a';ctx.fillRect(x+14,y+7,14,7);ctx.fillStyle='#5cecff';ctx.fillRect(x+22,y+9,6,3);ctx.fillStyle='#6c9dff';ctx.fillRect(x+8,y+22,25,23);ctx.fillStyle='#b18cff';ctx.fillRect(x+3,y+25,8,19);ctx.fillStyle='#b7faff';ctx.fillRect(x+11,y+44,8,13);ctx.fillRect(x+24,y+44,8,13);ctx.fillStyle='#5cecff';ctx.fillRect(x+7,y+56,13,3);ctx.fillRect(x+23,y+56,13,3)}
+ ctx.restore();if(player.grounded&&state==='playing'&&frame%5===0)particles.push({x:x+5,y:ground-3,vx:-rand(2,4),vy:-rand(0,2),life:18,max:18,color:'#5cecff',size:3});
+}
+function drawObstacle(o){ctx.save();ctx.shadowBlur=18;ctx.shadowColor='#ff5c9b';if(o.kind==='beam'){ctx.fillStyle='#5a244d';ctx.fillRect(o.x,o.y,o.w,o.h);ctx.strokeStyle='#ff83b9';ctx.lineWidth=3;ctx.strokeRect(o.x+2,o.y+2,o.w-4,o.h-4);ctx.fillStyle='#ffb0d0';ctx.fillRect(o.x+8,o.y+7,o.w-16,4)}else{ctx.fillStyle='#51264f';ctx.fillRect(o.x,o.y,o.w,o.h);ctx.strokeStyle='#ff77b5';ctx.lineWidth=3;ctx.strokeRect(o.x+2,o.y+2,o.w-4,o.h-4);ctx.fillStyle='#ff9bc9';ctx.fillRect(o.x+o.w/2-3,o.y+7,6,o.h-14)}ctx.restore()}
+function draw(){
+ ctx.save();if(shake>0){ctx.translate(rand(-shake,shake),rand(-shake,shake));shake*=.82;if(shake<.5)shake=0}
+ background();obstacles.forEach(drawObstacle);
+ orbs.forEach(o=>{ctx.save();ctx.translate(o.x,o.y+Math.sin(o.phase)*5);ctx.shadowBlur=24;ctx.shadowColor='#ffe58a';ctx.fillStyle='#ffe58a';ctx.beginPath();ctx.arc(0,0,o.r,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff4c2';ctx.lineWidth=2;ctx.stroke();ctx.restore()});
+ drawPlayer();particles.forEach(p=>{ctx.globalAlpha=Math.max(0,p.life/(p.max||30));ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,p.size,p.size)});ctx.globalAlpha=1;
+ if(state==='paused'){ctx.fillStyle='#dffaff';ctx.font='bold 24px system-ui';ctx.textAlign='center';ctx.fillText('SIMULATION PAUSED',W/2,70)}
+ ctx.restore();
+}
+function loop(){update();draw();requestAnimationFrame(loop)}
+function key(e){if(['Space','ArrowUp','KeyW','ArrowDown','KeyS'].includes(e.code))e.preventDefault();if(['Space','ArrowUp','KeyW'].includes(e.code)){if(!e.repeat)jump()}if(['ArrowDown','KeyS'].includes(e.code)){if(!e.repeat)slide()}if(e.code==='KeyP'||e.code==='Escape')pause();if(e.code==='KeyR')start()}
+window.addEventListener('keydown',key);
+canvas.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&state==='playing')jump()});
+$('start').onclick=start;$('jump').addEventListener('pointerdown',e=>{e.preventDefault();jump()});$('slide').addEventListener('pointerdown',e=>{e.preventDefault();slide()});$('pause').onclick=pause;$('pauseDesk').onclick=pause;
+reset();loop();
+})();
+</script>
+</body>
+</html>

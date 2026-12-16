@@ -14,8 +14,8 @@ Transformo ideias em soluções digitais bem construídas e cuido do ciclo intei
 ## Projetos em destaque
 
 <p align="center">
-  <a href="https://www.dmcodesolutions.com.br/"><img width="49%" src="./dmcode.svg" alt="DmCode Solutions: experiências digitais sob medida. Next.js, TypeScript e Tailwind." /></a>
-  <a href="https://github.com/DanniellMendss/sistema-agendamento"><img width="49%" src="./agenda.svg" alt="Sistema de Agendamentos: clientes, serviços e agenda. React, Node.js, Express e MongoDB." /></a>
+  <a href="https://www.dmcodesolutions.com.br/"><img width="49%" src="./dmcodee.svg" alt="DmCode Solutions: experiências digitais sob medida. Next.js, TypeScript e Tailwind." /></a>
+  <a href="https://github.com/DanniellMendss/sistema-agendamento"><img width="49%" src="./agendaa.svg" alt="Sistema de Agendamentos: clientes, serviços e agenda. React, Node.js, Express e MongoDB." /></a>
 </p>
 <p align="center">Código: <a href="https://github.com/DanniellMendss/dmcodesolutions-site">site da DmCode</a> e <a href="https://github.com/DanniellMendss/sistema-agendamento">sistema de agendamentos</a></p>
 

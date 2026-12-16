@@ -1,8 +1,3 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050914,45:10264A,100:00D9FF&text=DANIEL%20MENDES&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=59&animation=fadeIn" /><a href="https://www.dmcodesolutions.com.br/"><img src="https://img.shields.io/badge/DMCODE_SOLUTIONS-050914?style=for-the-badge&logo=vercel&logoColor=5CE1FF" /></a>
-<a href="https://portfolio.dmcodesolutions.com.br/"><img src="https://img.shields.io/badge/PORTFOLIO-10264A?style=for-the-badge&logo=googlechrome&logoColor=5CE1FF" /></a>
-<a href="https://linkedin.com/in/danielmendes"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:contato@dmcodesolutions.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
 <div align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
@@ -10,65 +5,103 @@
 </picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
 </div>currently_building
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=5CE1FF&center=true&vCenter=true&width=760&lines=Transformando+problemas+reais+em+solu%C3%A7%C3%B5es.;Do+frontend+%C3%A0+infraestrutura.;Construindo.+Automatizando.+Evoluindo." alt="Apresentação animada" />
-<img src="https://komarev.com/ghpvc/?username=DanniellMendss&label=VISITAS&color=0891b2&style=flat-square" alt="Visualizações do perfil" />
-<img src="https://img.shields.io/github/followers/DanniellMendss?label=SEGUIDORES&style=flat-square&color=123B5D" alt="Seguidores" /></div>whoami
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,45:102A43,100:00C2D7&text=DANIEL%20MENDES&fontColor=F4FBFF&fontSize=58&fontAlignY=42&desc=SOFTWARE%20%2F%20SYSTEMS%20%2F%20IDEAS&descSize=15&descAlignY=62&animation=fadeIn" /><a href="https://www.dmcodesolutions.com.br/">
+  <img src="https://img.shields.io/badge/DMCODE-0B1728?style=flat-square&logo=vercel&logoColor=61E7F2" />
+</a>
+<a href="https://portfolio.dmcodesolutions.com.br/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-0B1728?style=flat-square&logo=googlechrome&logoColor=61E7F2" />
+</a>
+<a href="https://linkedin.com/in/danielmendes">
+  <img src="https://img.shields.io/badge/LINKEDIN-0B1728?style=flat-square&logo=linkedin&logoColor=61E7F2" />
+</a>
+<a href="mailto:contato@dmcodesolutions.com">
+  <img src="https://img.shields.io/badge/CONTATO-0B1728?style=flat-square&logo=gmail&logoColor=61E7F2" />
+</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1000&color=72E5F0&center=true&vCenter=true&width=720&lines=Eu+gosto+de+construir+coisas+que+funcionam.;Do+primeiro+rascunho+ao+deploy.;C%C3%B3digo+%C3%A9+ferramenta.+Resolver+%C3%A9+o+objetivo." alt="Frases sobre desenvolvimento" /></div>
+Sobre mim
 Sou Daniel Mendes, desenvolvedor e fundador da DmCode Solutions.
 
-Gosto de transformar necessidades em produtos digitais: entender o problema, desenhar uma solução simples de usar e construir algo confiável para funcionar no dia a dia. Meu trabalho e meus estudos passam por desenvolvimento web, APIs, automação, infraestrutura e tecnologia aplicada a operações reais.
-- Desenvolvimento: aplicações web, interfaces, APIs e integrações.
-- Automação & IA: workflows, agentes e ferramentas para reduzir trabalho repetitivo.
-- Infraestrutura: Linux, Docker, servidores e serviços self-hosted.
-- Agrotech: digitalização de processos, manutenção e operações de campo.
-- Game development: experiências interativas, UEFN e Verse.
-Tecnologia boa não é só a que impressiona. É a que resolve, simplifica e continua funcionando.
+Gosto de pegar uma ideia, entender o problema por trás dela e transformar isso em uma solução digital bem construída. Tenho interesse em todo o caminho: interface, regras de negócio, APIs, banco de dados, automações e infraestrutura.
 
-toolkit
-<div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,html,css,tailwind,python,postgres,mongodb,docker,linux,git,github,vscode,cloudflare,figma&perline=9" />
-</div>Área	Tecnologias e ferramentas
+Não quero construir só telas bonitas. Quero criar ferramentas úteis, rápidas de usar e que façam sentido no mundo real.
+DANIEL.MENDES
+────────────────────────────────────────
+ROLE       Desenvolvedor  /  DmCode Solutions
+INTERESTS  Software · Automação · Infraestrutura
+EXPLORING  IA aplicada · Agrotech · Game Dev
+MINDSET    Aprender, construir, testar, melhorar
+STATUS     Sempre trabalhando na próxima ideia
+O que me move
+<table>
+<tr>
+<td width="50%" valign="top">01 — Software
+Aplicações web, dashboards, sistemas de gestão, APIs e integrações. Do desenho da experiência à lógica que mantém tudo funcionando.
+</td>
+<td width="50%" valign="top">02 — Automação & IA
+Processos mais inteligentes, integrações entre ferramentas, agentes e IA aplicada para tirar tarefas repetitivas do caminho.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">03 — Infraestrutura
+Linux, Docker, servidores, deploy e serviços próprios. Gosto de entender também o que acontece por trás da aplicação.
+</td>
+<td width="50%" valign="top">04 — Novas experiências
+Tecnologia aplicada ao agronegócio, experiências interativas, UEFN e Verse. Sempre explorando novas formas de construir.
+</td>
+</tr>
+</table>Ferramentas do meu dia a dia
+<div align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,tailwind,html,css,postgres,mongodb,firebase,docker,linux,git,github,aws,vercel,figma&perline=10" /></div><details>
+<summary><b>Ver stack por área</b></summary>
+<br/>Área	Tecnologias
 Frontend	React · Next.js · TypeScript · JavaScript · Tailwind CSS
-Backend	Node.js · Express · APIs REST
-Dados	PostgreSQL · MongoDB · Firebase
-Infra & entrega	Linux · Docker · Cloudflare · Git · GitHub · Vercel
-Exploração	n8n · IA aplicada · UEFN · Verse
-selected_work
-<div align="center"><a href="https://www.dmcodesolutions.com.br/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DanniellMendss&repo=dmcodesolutions-site&theme=transparent&hide_border=true&title_color=5CE1FF&icon_color=5CE1FF&text_color=C9D7E5" alt="DmCode Solutions" />
-</a>
-<a href="https://github.com/DanniellMendss/sistema-agendamento">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DanniellMendss&repo=sistema-agendamento&theme=transparent&hide_border=true&title_color=5CE1FF&icon_color=5CE1FF&text_color=C9D7E5" alt="Sistema de Agendamentos" />
-</a></div>- DmCode Solutions — presença digital e soluções web com identidade visual própria.
-- Sistema de Agendamentos — dashboard para gestão de clientes, serviços e agendamentos.
-playable_experiment // 001
+Backend	Node.js · Express · Prisma
+Banco de dados	PostgreSQL · MongoDB · Firebase
+Infraestrutura	Docker · Linux · AWS · Vercel
+Design & fluxo	Figma · Git · GitHub
+</details>Projetos em destaque
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://www.dmcodesolutions.com.br/">DmCode Solutions ↗</a>
+Minha iniciativa para desenvolver experiências digitais e soluções sob medida.
+
+<a href="https://github.com/DanniellMendss/dmcodesolutions-site">Ver repositório</a>
+
+Next.js TypeScript Tailwind
+</td>
+<td width="50%" valign="top"><a href="https://github.com/DanniellMendss/sistema-agendamento">Sistema de Agendamentos ↗</a>
+Aplicação de gestão para organizar clientes, serviços e agendamentos em uma experiência administrativa.
+
+React Node.js MongoDB Express
+</td>
+</tr>
+</table>Um projeto fora do comum
 <div align="center"><a href="https://DanniellMendss.github.io/dm-runner/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=125&color=0:050914,50:10264A,100:00D9FF&text=DM%20RUNNER&fontColor=EAFBFF&fontSize=42&fontAlignY=42&desc=DIGITAL%20ESCAPE%20%E2%80%94%20ENDLESS%20SCI-FI%20RUNNER&descAlignY=72" alt="DM Runner - Digital Escape" />
-</a>Uma experiência arcade feita em HTML, CSS e JavaScript puro.
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=145&color=0:07101F,55:102D49,100:00C9D8&text=DM%20RUNNER&fontColor=E9FCFF&fontSize=43&fontAlignY=42&desc=AN%20ARCADE%20EXPERIMENT%20BY%20DANIEL%20MENDES&descSize=12&descAlignY=72" alt="DM Runner" />
+</a>Um mini game sci-fi feito para sair do padrão de um perfil de desenvolvedor.
 <a href="https://DanniellMendss.github.io/dm-runner/">
-  <img src="https://img.shields.io/badge/▶%20JOGAR%20DM%20RUNNER-00D9FF?style=for-the-badge&logo=github&logoColor=050914&labelColor=10264A" alt="Jogar DM Runner" />
+  <img src="https://img.shields.io/badge/ABRIR%20O%20JOGO-00C9D8?style=for-the-badge&logo=github&logoColor=06101B" alt="Abrir DM Runner" />
 </a>
-<sub>Pule, deslize, colete energia e tente alcançar o próximo setor. Desktop e mobile.</sub>
-</div>github_activity
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=DanniellMendss&show_icons=true&hide_border=true&theme=transparent&title_color=5CE1FF&icon_color=5CE1FF&text_color=C9D7E5&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanniellMendss&layout=compact&hide_border=true&theme=transparent&title_color=5CE1FF&text_color=C9D7E5" /><img width="90%" src="https://streak-stats.demolab.com?user=DanniellMendss&theme=transparent&hide_border=true&ring=5CE1FF&fire=5CE1FF&currStreakLabel=5CE1FF&sideLabels=C9D7E5&dates=8193A8" /></div>contributions.exe
+<sub>Abra, jogue e tente superar seu próprio recorde.</sub>
+</div>Atividade no GitHub
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanniellMendss&bg_color=050816&color=9BDDE5&line=00C9D8&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" /></div>Contribuições, em modo arcade
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
+</picture></div>
+<div align="center">Vamos construir alguma coisa boa?
+Se você tem uma ideia, um projeto ou quer trocar conhecimento, pode me encontrar por aqui:
 
-[ FOCUS ]
-  > Criar software útil e bem construído
-  > Explorar IA aplicada e automações
-  > Desenvolver produtos independentes
-  > Conectar tecnologia a operações reais
-  > Aprender, testar e compartilhar
+<a href="mailto:contato@dmcodesolutions.com"><b>contato@dmcodesolutions.com</b></a>
 
-[ PRINCIPLE ]
-  Think clearly.
-  Build boldly.
-  Keep evolving.
-connect
-Tem uma ideia, um desafio ou quer trocar experiências?
-<div align="center">
-<a href="mailto:contato@dmcodesolutions.com"><img src="https://img.shields.io/badge/FALE_COMIGO-contato%40dmcodesolutions.com-050914?style=for-the-badge&logo=gmail&logoColor=5CE1FF" /></a>
+<a href="https://www.dmcodesolutions.com.br/">DmCode Solutions</a> ·
+<a href="https://portfolio.dmcodesolutions.com.br/">Portfólio</a> ·
+<a href="https://linkedin.com/in/danielmendes">LinkedIn</a>
 
-THINK · BUILD · AUTOMATE · INNOVATE
 
-<sub>Feito com curiosidade, café e muitas linhas de código.</sub>
-</div>
+
+<sub>Feito por Daniel Mendes · THINK DEEPLY / BUILD USEFULLY / KEEP EVOLVING</sub>
+</div><!--
+Se você chegou até aqui, encontrou o código-fonte do perfil.
+A melhor parte de qualquer projeto costuma estar nos detalhes.
+-->

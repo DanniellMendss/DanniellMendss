@@ -51,12 +51,7 @@ playable_experiment // 001
 </div>github_activity
 <div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=DanniellMendss&show_icons=true&hide_border=true&theme=transparent&title_color=5CE1FF&icon_color=5CE1FF&text_color=C9D7E5&rank_icon=github" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanniellMendss&layout=compact&hide_border=true&theme=transparent&title_color=5CE1FF&text_color=C9D7E5" /><img width="90%" src="https://streak-stats.demolab.com?user=DanniellMendss&theme=transparent&hide_border=true&ring=5CE1FF&fire=5CE1FF&currStreakLabel=5CE1FF&sideLabels=C9D7E5&dates=8193A8" /></div>contributions.exe
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DanniellMendss/DanniellMendss/output/pacman-contribution-graph.svg" />
-</picture><sub>Contribuições reais. Pac-Man virtual. Atualização automatizada pelo GitHub Actions.</sub>
-</div>currently_building
+
 [ FOCUS ]
   > Criar software útil e bem construído
   > Explorar IA aplicada e automações
